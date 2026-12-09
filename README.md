@@ -1,20 +1,16 @@
-# R Hands-on Exercises
+# Pharma R Hands-on Exercises
+This fork contains my work and notes for the Pfizer Pharma Hands-On Exercises, a collection of R-based projects focused on clinical trial data analysis. This covers data import and cleaning, data manipulation, data visualisation, clinical trial datasets
 
-## License information
 
-The contents of this repository are provided under the Creative Commons Attribution (CC-BY) 4.0 license as laid out in the LICENSE.md file.
+# Original documentation
+The original materials, documentation, and licensing information can be found in the upstream repository.
 
-## Background
 
-The R projects in this repository designed for the programmers in clinical research who are familiar with programming concepts and who might have previously used SAS for data transformation and visualization. Projects have useful tips that help to connect most common SAS programming principles with techniques that are used in R. All exercises use open-source [CDISC ADaM datasets](https://github.com/phuse-org/phuse-scripts/tree/master/data/adam/cdisc) that were created for training/testing purposes.
 
-## Why are Pfizer sharing this?
 
-We have created these learning modules to help our colleagues migrate to using R, giving them data and tasks that will be familiar to them. By sharing these modules, we hope that others might further refine the content, adding new modules or refining the concepts in them.
+## About
 
-## What is in this repository?
-
-This repo consists of 14 hands-on training "MiniProjects". Each MiniProject corresponds with the R concept that the exercise is dedicated to. It is highly recommended to complete exercises 1 through 8 in order since (1) they are build on top of each other and (2) increase in complexity with each next exercise. On the other hand, exercises 9 through 14 can be completed in any order.
+This repo consists of 14 hands-on training "MiniProjects". Each MiniProject corresponds with the R concept that the exercise is dedicated to.
 
 ### List of mini-projects and their topics:
 
@@ -35,36 +31,9 @@ This repo consists of 14 hands-on training "MiniProjects". Each MiniProject corr
 | MiniProject13.Rmd | Code style - be kind to future you (and anyone else that reads your code).                                                                                                                                                                   |
 | MiniProject14.Rmd | R snippets - Learn how to create R snippets to boost productivity and automate make repetitive tasks.                                                                                                                                        |
 
-We recognise that many of the tasks presented in MiniProjects1-6 are covered by functionality in the [Pharmaverse](https://pharmaverse.org/) packages like {[admiral](https://github.com/pharmaverse/admiral)}, {[tidytlg](https://github.com/pharmaverse/tidytlg)} and {[tfrmt](https://github.com/GSK-Biostatistics/tfrmt)} but our goal is that colleagues understand the basic building blocks of what R is doing via functions in {[dplyr](https://dplyr.tidyverse.org/)} and other common data manipulation packages first before moving on.
+# Purpose 
+I am using these exercises to strengthen my practical skills in R programming, data analysis, and clinical trial research workflows. This repository also serves as a personal portfolio documenting my progress while working with healthcare and clinical trial datasets.
 
-### Pre-requisites, package installation and \\{renv\\}:
+# Progress
+[x] MiniProject1
 
-As these MiniProjects are written in Rmarkdown documents, explanation and code are presented together, and we only assume that delegates have access to RStudio IDE and have had an initial orientation about using the IDE and running code with Rmarkdown. We recommend using a consistent environment for delegates, such as that provided by Posit Cloud, Posit Workbench, Docker or similar. Troubleshooting R installation issues across desktop R when there might be a wide range of OS, R versions, installation paths etc. adds a huge overhead to training.
-
-Prior to attempting exercises, run setup.R installation script to ensure proper installation of the libraries that are not installed on your machine, but needed for the projects. The code in the script checks if you have all packages necessary for exercises, otherwise installs and loads packages from CRAN.
-
-We recommend the use of the {renv} package to manage packages associated with this application. This allows you to isolate packages and package versions used with projects in this repository from other projects.
-
-To do so, first create a new RStudio project (if you haven't already created an RStudio project based on the Github repository). Be sure to select the option to use {renv} with the project. Open the file "setup.R". If you haven't already, you can install and activate the {renv} framework by running the commented out lines. We have tested the content in this repository using the R packages as at 2024-03-01 and we recommend installing from Posit Package Manager to get those packages at that date and install into the {renv} environment. Please select the appropriate PPM repository for your Operating System (OS). You can then install the package dependencies into the {renv} environment within the project.
-
-### Additional resources in this repository include:
-
--   /img folder contains images and screenshots used by .Rmd exercises files.
-
--   Mini-project12_Example folder contains testing structure and scripts example.
-
-## How should I submit questions, queries and enhancements?
-
-You should fork this repository and submit a pull-request. Issues and questions can be raised in the Issues tab within this repository.
-
-## Developers
-
--   Mike K Smith
-
--   Natalia Andriychuk
-
--   Samir Parmar
-
--   Leanne Vicente
-
--   Rajni Bhaya
